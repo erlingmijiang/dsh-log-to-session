@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话日志导入",
+    "description": "把 DSH 导出的会话日志（ZIP 或 session.v4.jsonl）转换回可继续对话的新会话：选择目标工作区与简要配置后直接恢复。",
+    "detail": "docs/DETAIL.md"
+  }
+}

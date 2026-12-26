@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Log Import",
+    "description": "Convert a DSH-exported session log (ZIP or session.v4.jsonl) back into a continuable session after picking a target workspace and a few options.",
+    "detail": "docs/DETAIL.md"
+  }
+}

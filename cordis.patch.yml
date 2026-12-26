@@ -1,0 +1,6 @@
+# dsh-log-to-session —— bundle 补丁。
+# 宿主半区（日志解析/写入/工作区挂载/HTTP 数据面）由这一行挂载；
+# 浏览器半区（侧栏入口 + 导入浮层）由 package.json 的 dsh.client 声明加载。
+- insert:
+    - id: dsh-log-to-session
+      name: 'dsh-log-to-session'
